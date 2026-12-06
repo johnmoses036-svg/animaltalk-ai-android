@@ -1,0 +1,27 @@
+
+name: animaltalk_ai
+description: AI-powered cat communication assistant.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.27.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  record: ^6.1.2
+  just_audio: ^0.10.5
+  path_provider: ^2.1.5
+  speech_to_text: ^7.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
